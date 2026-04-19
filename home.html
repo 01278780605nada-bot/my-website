@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Home</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<nav>
+    <a href="home.html">Home</a>
+    <a href="about.html">About</a>
+    <a href="index.html">Login</a>
+</nav>
+
+<header>
+    <h1>Accessories Store</h1>
+    <p>Elegant & Stylish Collection</p>
+</header>
+
+<div class="products">
+
+    <div class="card" onclick="openProduct('necklace')">
+        <img src="https://i.ebayimg.com/images/g/UbUAAeSwV~lpL~MH/s-l1600.webp">
+        <h3>Necklace</h3>
+    </div>
+
+    <div class="card" onclick="openProduct('bracelet')">
+        <img src="https://m.media-amazon.com/images/I/41sLfy7wGKL._AC_SX679_.jpg">
+        <h3>Bracelet</h3>
+    </div>
+
+    <div class="card" onclick="openProduct('ring')">
+        <img src="https://img.kwcdn.com/product/open/35b39009916f408e86b90e4378d26205-goods.jpeg">
+        <h3>Ring</h3>
+    </div>
+
+</div>
+
+<script>
+function openProduct(name){
+    window.location.href = "product.html?item=" + name;
+}
+</script>
+
+</body>
+</html>

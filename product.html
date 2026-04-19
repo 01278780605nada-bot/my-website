@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Product Details</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<nav>
+    <a href="home.html">Home</a>
+    <a href="about.html">About</a>
+</nav>
+
+<div class="box" id="productBox"></div>
+
+<script>
+const products = {
+    necklace: {
+        name: "Necklace",
+        desc: "Gold elegant necklace 💛 perfect for parties and daily wear.",
+        price: "150 EGP"
+    },
+    bracelet: {
+        name: "Bracelet",
+        desc: "Stylish bracelet ✨ simple and modern design.",
+        price: "120 EGP"
+    },
+    ring: {
+        name: "Ring",
+        desc: "Beautiful ring 💍 shiny and elegant look.",
+        price: "100 EGP"
+    }
+};
+
+let params = new URLSearchParams(window.location.search);
+let item = params.get("item");
+
+let box = document.getElementById("productBox");
+
+if(products[item]){
+    box.innerHTML = `
+        <h1>${products[item].name}</h1>
+        <p>${products[item].desc}</p>
+        <h3>Price: ${products[item].price}</h3>
+    `;
+} else {
+    box.innerHTML = "<h1>Product not found</h1>";
+}
+</script>
+
+</body>
+</html>
